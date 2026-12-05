@@ -14,3 +14,5 @@ The following spells are inscribed in the book, which also contains 15 blank pag
 ***2nd Level.*** *[Ray of Enfeeblement](https://www.dndbeyond.com/spells/ray-of-enfeeblement)*, *[Scorching Ray](https://www.dndbeyond.com/spells/scorching-ray)*, *[Ray of Befuddlement](https://homebrewery.naturalcrit.com/share/EaLHi4SpxXEV)*, *[Ray of Clumsiness](https://homebrewery.naturalcrit.com/share/YdY23cBDxbjx)*, *[Ray of Disfigurement](https://homebrewery.naturalcrit.com/share/EJgBTPfW961e)*, *[Ray of Doubt](https://homebrewery.naturalcrit.com/share/EK-PEM_VnpKJ)*, and *[Ray of Frailty](https://homebrewery.naturalcrit.com/share/20-4It_MvIAP)*.
   
 A successful DC 13 Intelligence (Arcana) check reveals that the book was originally written by a wizard obsessed with ray spells, many of which are unique. Later owners have added their own variations and notes in the margins.
+
+***Author&rsquo;s note:*** The additional Ray spells are homebrew. Each focuses on a different ability score to [disadvantage](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Disadvantage) on a target along with other non-damage effects.
