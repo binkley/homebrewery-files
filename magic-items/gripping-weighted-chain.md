@@ -1,5 +1,5 @@
 # Gripping Weighted Chain
-*Weapon (weighted chain), uncommon*
+*Weapon (weighted chain), Uncommon*
 
 Gripping Weighted Chain is a [weighted chain](https://www.dndbeyond.com/equipment/233-weighted-chain) with an entangling option. You can deal damage or entangle in the same attack, but not both.
 
@@ -7,6 +7,6 @@ Gripping Weighted Chain is a [weighted chain](https://www.dndbeyond.com/equipmen
 
 ***Escaping.*** The target or one creature within 5 feet of it can use its action to make a Strength (Athletics) or Dexterity (Acrobatics) check against the same DC. On a success, the creature is no longer **held** and the [Restrained](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#RestrainedCondition) condition ends. Only one escape check can be made each round, regardless of how many creatures are eligible to attempt it.
 
-***Dragging Creatures.*** You can use a [bonus action](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#BonusAction) to pull a **held** target up to 10 feet toward you (it must end the pull within your reach). When you move using your walking [speed](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Speed), you can drag the target with you, provided it remains within the weapon&rsquo;s 10-foot reach. If you move more than 10 feet beyond the target without dragging it, it is no longer **held**. You cannot drag the creature while using a climb, fly, or swim speed, or while under the effects of a spell or feature that grants a special form of movement.
+***Dragging Creatures.*** You can use a [bonus action](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#BonusAction) to pull a **held** target up to 10 feet toward you (it must end the pull within your reach). When you move using your walking [speed](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Speed), you can drag the target with you, provided it remains within the weapon&rsquo;s 10-foot reach. If you move more than 10 feet beyond the target without dragging it, it is no longer **held**. You can&rsquo;t drag the creature while using a climb, fly, or swim speed, or while under the effects of a spell or feature that grants a special form of movement.
 
 While a creature is held by this weapon, you can&rsquo;t use the weapon to attack a different creature.
