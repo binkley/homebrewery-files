@@ -9,4 +9,4 @@ Gripping Weighted Chain is a [chain](https://www.dndbeyond.com/equipment/521-cha
 
 ***Dragging Creatures.*** You can use a [bonus action](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#BonusAction) to pull a **held** target up to 10 feet toward you (it must end the pull within your reach). When you move using your walking [speed](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Speed), you can drag the target with you, provided it remains within the weapon&rsquo;s 10-foot reach. If you move more than 10 feet beyond the target without dragging it, it is no longer **held**. You can&rsquo;t drag the creature while using a climb, fly, or swim speed, or while under the effects of a spell or feature that grants a special form of movement.
 
-While a creature is held by this weapon, you can&rsquo;t use the weapon to attack a different creature.
+While a creature is **held** by this weapon, you can&rsquo;t use the weapon to attack a different creature.
