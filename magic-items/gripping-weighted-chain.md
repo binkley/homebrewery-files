@@ -1,7 +1,7 @@
 # Gripping Weighted Chain
 *Weapon (weighted chain), Uncommon*
 
-Gripping Weighted Chain is a [weighted chain](https://www.dndbeyond.com/equipment/233-weighted-chain) with an entangling option. You can deal damage or entangle in the same attack, but not both.
+Gripping Weighted Chain is a [chain](https://www.dndbeyond.com/equipment/521-chain) and [weighted chain](https://www.dndbeyond.com/equipment/233-weighted-chain) with an entangling option. You can deal damage or entangle in the same attack, but not both.
 
 ***Entangling.*** Your chain can wrap the target or hook onto them. When you take the [Attack](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#AttackAction) action and hit a creature with this weapon, you can forgo the weapon&rsquo;s damage. The target must succeed on a Dexterity saving throw (DC 8 + your Strength or Dexterity modifier + your proficiency bonus) or have the [Restrained](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#RestrainedCondition) condition and be **held**. The target succeeds automatically if it is two or more [sizes](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Size) larger than you. Until a creature escapes, it remains **held**.
 
