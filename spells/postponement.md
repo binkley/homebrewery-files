@@ -12,4 +12,9 @@ Choose a creature you can see within range. Until the spell ends, the target&rsq
 
 When the spell ends, the target gains 1 level of [exhaustion](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#ExhaustionCondition). Then apply all deferred damage and healing (temporary hit points absorb damage as normal), and check for massive damage or other hit point-based effects. If your [concentration](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Concentration) ends early, these effects occur immediately.
 
-This spell does not apply to conditions or other effects that do not change hit points.
+This spell has no effect on conditions or other effects that do not change hit points.
+
+{{note
+You can always postpone the inevitable but the bill always comes due. <br/>
+&mdash; Bobert, a local cleric
+}}
