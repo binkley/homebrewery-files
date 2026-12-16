@@ -15,6 +15,6 @@ When the spell ends, the target gains 1 level of [exhaustion](https://www.dndbey
 This spell has no effect on conditions or other effects that do not change hit points.
 
 {{note
-You can always postpone the inevitable but the bill always comes due. <br/>
+You can postpone the inevitable but the bill always comes due. <br/>
 &mdash; Bobert, a local cleric
 }}
